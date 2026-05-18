@@ -1,4 +1,4 @@
-version: 1
+requires_meltano: ">=4"
 default_environment: dev
 project_id: tap-rilla-test
 
@@ -46,7 +46,7 @@ plugins:
       - label: Processed Date
         value: processedDate
     config:
-      start_date: '2024-01-01'
+      start_date: '2025-05-15'
 
   loaders:
   - name: target-jsonl
