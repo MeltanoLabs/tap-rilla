@@ -222,7 +222,7 @@ class TranscriptsStream(Stream):
     name = "transcripts"
     primary_keys = ("conversation_id", "turn_index")
     replication_key = None
-    state_partitioning_keys = ("conversation_id",)
+    state_partitioning_keys = ()
     parent_stream_type = ConversationsStream
     ignore_parent_replication_key = True
 
