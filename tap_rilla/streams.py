@@ -224,7 +224,6 @@ class TranscriptsStream(Stream):
     replication_key = None
     state_partitioning_keys = ()
     parent_stream_type = ConversationsStream
-    ignore_parent_replication_key = True
 
     schema = th.PropertiesList(
         th.Property("conversation_id", th.StringType, description="The parent conversation ID"),
